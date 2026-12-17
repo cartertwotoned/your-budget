@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Extra Info.plist entries merged into the generated one. The URL scheme lets the
+	     shopping trip Live Activity open the app straight to "Log spending". -->
+	<!-- The app uses no encryption beyond what iOS provides, so App Store Connect doesn't ask about export compliance. -->
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<!-- Lets iCloud wake the app briefly to download changes made on another device. -->
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.example.YourBudget</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>yourbudget</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>
